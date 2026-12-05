@@ -4,7 +4,7 @@ import { containerClass } from "../common/site-container";
 
 export function Hero() {
   return (
-    <section id="inicio" className="relative isolate h-[clamp(350px,34.57vw,470px)] overflow-hidden bg-[#0b0d0a] text-white max-[640px]:h-138.75">
+    <section id="inicio" className="relative isolate h-[clamp(350px,34.57vw,470px)] scroll-mt-17 overflow-hidden bg-[#0b0d0a] text-white max-[640px]:h-138.75">
       <Image
         src="/images/hero-julio.webp"
         alt="Proteína whey y creatina Julio Suplementos sobre una base de piedra"

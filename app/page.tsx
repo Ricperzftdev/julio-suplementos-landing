@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <>
       <NavBar />
-      <main>
+      <main className="pt-17">
         <Hero />
         <Products />
         <Process />

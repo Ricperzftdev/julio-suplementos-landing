@@ -16,12 +16,14 @@ export function Button({
   variant = "lime",
   external = false,
   className = "",
+  onClick,
 }: {
   children: ReactNode;
   href: string;
   variant?: "lime" | "outline";
   external?: boolean;
   className?: string;
+  onClick?: () => void;
 }) {
   const baseClass =
     "inline-flex items-center justify-center rounded-[10px] text-center text-[16px] leading-[1.15] font-[750] transition-[background-color,transform] duration-200 hover:-translate-y-[2px] motion-reduce:transition-none";
@@ -34,6 +36,7 @@ export function Button({
     <a
       className={`${baseClass} ${variantClass} ${className}`.trim()}
       href={href}
+      onClick={onClick}
       {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
     >
       {children}

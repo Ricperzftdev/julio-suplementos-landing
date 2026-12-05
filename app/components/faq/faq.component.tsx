@@ -19,7 +19,7 @@ const questions = [
 
 export function Faq() {
   return (
-    <section id="preguntas" className="scroll-mt-5 bg-[#f7f7f5] pt-5.5 pb-4.5 max-[640px]:pt-7 max-[640px]:pb-6">
+    <section id="preguntas" className="scroll-mt-17 bg-[#f7f7f5] pt-5.5 pb-4.5 max-[640px]:pt-7 max-[640px]:pb-6">
       <div className={containerClass}>
         <Heading className="mb-4.5!">Preguntas frecuentes</Heading>
         <div className="grid gap-2.5">
