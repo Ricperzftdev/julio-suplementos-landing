@@ -1,7 +1,21 @@
+import { Footer } from "./components/footer/footer.component";
+import { Faq } from "./components/faq/faq.component";
+import { Hero } from "./components/hero/hero.component";
+import { NavBar } from "./components/navbar/navbar.component";
+import { Process } from "./components/process/process.component";
+import { Products } from "./components/products/products.component";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-between p-24">
-      <h1>Hello World</h1>
-    </main>
+    <>
+      <NavBar />
+      <main>
+        <Hero />
+        <Products />
+        <Process />
+        <Faq />
+      </main>
+      <Footer />
+    </>
   );
 }
