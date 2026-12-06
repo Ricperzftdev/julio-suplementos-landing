@@ -59,7 +59,7 @@ export function Faq() {
               "Hola, quiero hacer un pedido en Julio Suplementos.",
             )}
             external
-            className="min-h-11.75! min-w-68.5 text-[20px] max-[640px]:w-full max-[640px]:min-w-0 max-[640px]:text-[17px]"
+            className="min-h-11.75! text-[20px] max-[640px]:w-full max-[640px]:min-w-0 max-[640px]:text-[17px]"
           >
             Escribir por WhatsApp
           </Button>
