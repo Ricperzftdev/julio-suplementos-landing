@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { Button, whatsappHref } from "../common/button.component";
+import { SectionLink } from "../common/section-link.component";
 import { containerClass } from "../common/site-container";
 
 const links = [
@@ -37,11 +38,11 @@ export function NavBar() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 h-17 bg-[#171917] text-white shadow-sm">
       <div className={`${containerClass} flex h-full items-center justify-between`}>
-        <a className="flex shrink-0 items-center" href="#inicio" aria-label="Julio Suplementos, ir al inicio" onClick={() => setMenuOpen(false)}>
+        <SectionLink className="flex shrink-0 items-center" id="inicio" aria-label="Julio Suplementos, ir al inicio" onNavigate={() => setMenuOpen(false)}>
           <Image src="/images/logo-julio.png" alt="Julio Suplementos" width={116} height={48} priority className="h-auto w-29 max-[640px]:w-26.25" />
-        </a>
+        </SectionLink>
         <nav className="ml-auto mr-[clamp(34px,7vw,73px)] flex items-center gap-[clamp(30px,6.4vw,68px)] max-[900px]:mr-6 max-[900px]:gap-5.5 max-[640px]:hidden" aria-label="Navegación principal">
-          {links.map(({ label, id }) => <a className="whitespace-nowrap text-[16px] font-[650] hover:text-lime" key={id} href={`#${id}`}>{label}</a>)}
+          {links.map(({ label, id }) => <SectionLink className="whitespace-nowrap text-[16px] font-[650] hover:text-lime" key={id} id={id}>{label}</SectionLink>)}
         </nav>
         <Button href={whatsappHref("Hola, quiero consultar sobre los productos de Julio Suplementos.")} external className="min-h-9.5! min-w-29 rounded-[9px] px-4.5 py-2 max-[640px]:hidden">WhatsApp</Button>
         <button
@@ -73,14 +74,14 @@ export function NavBar() {
       >
         <div className={`${containerClass} flex flex-col py-4`}>
           {links.map(({ label, id }) => (
-            <a
+            <SectionLink
               key={id}
-              href={`#${id}`}
+              id={id}
               className="border-b border-white/15 py-3.5 text-[17px] font-semibold hover:text-lime"
-              onClick={() => setMenuOpen(false)}
+              onNavigate={() => setMenuOpen(false)}
             >
               {label}
-            </a>
+            </SectionLink>
           ))}
           <Button
             href={whatsappHref("Hola, quiero consultar sobre los productos de Julio Suplementos.")}
