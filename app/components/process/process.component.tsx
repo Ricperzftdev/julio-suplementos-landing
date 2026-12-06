@@ -1,4 +1,5 @@
 import { Heading } from "../common/heading.component";
+import { ScrollReveal } from "../common/scroll-reveal.component";
 import { containerClass } from "../common/site-container";
 
 const steps = [
@@ -10,7 +11,7 @@ const steps = [
 export function Process() {
   return (
     <section id="como-comprar" className="scroll-mt-17 bg-lime pt-4.75 pb-7 max-[640px]:pt-6.75 max-[640px]:pb-7.5">
-      <div className={containerClass}>
+      <ScrollReveal className={containerClass}>
         <Heading className="mb-4!">Cómo comprar</Heading>
         <ol className="m-0 grid list-none grid-cols-3 gap-0 p-0 max-[640px]:grid-cols-1 max-[640px]:gap-4.25">
           {steps.map((step, index) => (
@@ -23,7 +24,7 @@ export function Process() {
             </li>
           ))}
         </ol>
-      </div>
+      </ScrollReveal>
     </section>
   );
 }

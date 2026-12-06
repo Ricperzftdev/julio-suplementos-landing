@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Button, whatsappHref } from "../common/button.component";
 import { Heading } from "../common/heading.component";
+import { ScrollReveal } from "../common/scroll-reveal.component";
 import { containerClass } from "../common/site-container";
 
 const products = [
@@ -27,7 +28,7 @@ const products = [
 export function Products() {
   return (
     <section id="productos" className="scroll-mt-17 bg-[#f7f7f5] pt-6.75 pb-7.5 max-[640px]:pt-7 max-[640px]:pb-8.5">
-      <div className={containerClass}>
+      <ScrollReveal className={containerClass}>
         <Heading>Productos destacados</Heading>
         <div className="grid grid-cols-3 gap-4.5 max-[900px]:gap-3 max-[640px]:grid-cols-1 max-[640px]:gap-4.5">
           {products.map((product) => (
@@ -45,7 +46,7 @@ export function Products() {
             </article>
           ))}
         </div>
-      </div>
+      </ScrollReveal>
     </section>
   );
 }

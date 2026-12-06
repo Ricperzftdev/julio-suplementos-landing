@@ -1,5 +1,6 @@
 import { Button, whatsappHref } from "../common/button.component";
 import { Heading } from "../common/heading.component";
+import { ScrollReveal } from "../common/scroll-reveal.component";
 import { containerClass } from "../common/site-container";
 
 const questions = [
@@ -26,7 +27,7 @@ export function Faq() {
       id="preguntas"
       className="scroll-mt-17 bg-[#f7f7f5] pt-5.5 pb-4.5 max-[640px]:pt-7 max-[640px]:pb-6"
     >
-      <div className={containerClass}>
+      <ScrollReveal className={containerClass}>
         <Heading className="mb-4.5!">Preguntas frecuentes</Heading>
         <div className="grid gap-2.5">
           {questions.map(({ question, answer }) => (
@@ -64,7 +65,7 @@ export function Faq() {
             Escribir por WhatsApp
           </Button>
         </div>
-      </div>
+      </ScrollReveal>
     </section>
   );
 }

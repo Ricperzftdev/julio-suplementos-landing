@@ -11,3 +11,14 @@
   --font-display: var(--font-barlow-condensed), sans-serif;
   --font-sans: var(--font-inter), sans-serif;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-reveal[data-reveal="pending"] {
+    opacity: 0;
+  }
+
+  .scroll-reveal[data-reveal="visible"] {
+    opacity: 1;
+    transition: opacity 700ms ease-out;
+  }
+}
